@@ -1,16 +1,15 @@
-## Hi there 👋
+# Salam, mən Yadigaram
 
-<!--
-**yadigar89/yadigar89** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Rust öyrənirəm və real layihələr qururam. Məqsədim Rust ilə onlayn iş tapmaqdır.
+## Nə öyrənmişəm
 
-Here are some ideas to get you started:
+- Rust: struct, enum, trait, Result, testlər
+- serde ilə JSON, csv ilə CSV, clap ilə terminal proqramları
+- SQLite (rusqlite)
+- axum ilə veb server
+- git və GitHub
+- ## Layihələrim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [mehsul-axum](https://github.com/yadigar89/mehsul-axum) : axum və SQLite ilə veb tətbiq
+- [mehsul-sqlite](https://github.com/yadigar89/mehsul-sqlite) : clap və SQLite ilə terminal proqramı
+- [telebe-proqrami](https://github.com/yadigar89/telebe-proqrami) : Rust-da tələbə siyahısı proqramı
